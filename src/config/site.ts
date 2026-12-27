@@ -325,13 +325,13 @@ export const testimonials: Testimonial[] = [
     quote:
       "I started my PT with Vijay in March. It’s been 3 months now and I could see my energy and flexibility has improved a lot, my body got toned and he tracks my daily plate, step count and gives feedback and suggests alternatives if needed. I have gained all these in the comfort of my home as an online training yet getting better results and everyone complimented for the visible changes they could see. Day by day, the intensity of workout is gradually increased by him which is pushing us towards our goal. The motivation and kind of attention he provides kept me going so far with good improvement. I have never been this continuous in improvising my fitness earlier but now with Vijay i came this far and i am confident that i will reach my fitness goal.",
     name: "Maha Nathan",
-    detail: "Body recomp · 8 months",
+    detail: "Body recomp · 3 months",
   },
   {
     quote:
       "Mr. Vijay is an experienced trainer who understands your needs and recommends the right exercises tailored to them. His practical approach makes working with him easy, and he serves as an excellent guide for beginners also.",
     name: "Harry Harsha",
-    detail: "Rehab+strength training · 6 monts",
+    detail: "Rehab+strength training · 6 months",
   },
   
 ];
