@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { landingPages } from "@/config/landing";
 import { nav, site, social, waLink, whatsapp } from "@/config/site";
 import { WhatsAppIcon } from "./ui";
 
@@ -30,7 +31,7 @@ export function Footer() {
               </Link>
             ))}
             <Link
-              href="#contact"
+              href="/#contact"
               className="label py-1.5 transition-colors hover:text-lime-400"
             >
               Contact
@@ -70,6 +71,27 @@ export function Footer() {
             )}
           </div>
         </div>
+
+        <nav
+          aria-label="More pages"
+          className="mt-10 flex flex-wrap gap-x-7 gap-y-1 text-sm"
+        >
+          {landingPages.map((page) => (
+            <Link
+              key={page.slug}
+              href={`/${page.slug}/`}
+              className="py-1.5 transition-colors hover:text-lime-400"
+            >
+              {page.linkLabel}
+            </Link>
+          ))}
+          <Link
+            href="/calorie-calculator/"
+            className="py-1.5 transition-colors hover:text-lime-400"
+          >
+            Calorie calculator
+          </Link>
+        </nav>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-bone-50/12 pt-7 text-xs sm:flex-row sm:items-center sm:justify-between">
           <p>

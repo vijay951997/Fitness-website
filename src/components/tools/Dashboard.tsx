@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Reveal } from "../Reveal";
 import { Eyebrow, Heading, Lede, Section, cx } from "../ui";
+import { CalculatorDisclaimer } from "./CalculatorDisclaimer";
 import { ProfileBar } from "./ProfileBar";
 import { CaloriePanel } from "./panels/CaloriePanel";
 import { BmrPanel } from "./panels/BmrPanel";
@@ -198,19 +199,7 @@ export function Dashboard() {
       </Reveal>
 
       <Reveal delay={200}>
-        <p className="mt-8 max-w-3xl text-xs leading-relaxed text-bone-500">
-          These calculations provide estimates for general informational
-          purposes and are not medical advice. Individual requirements vary
-          with body composition, metabolism, medication and health conditions.
-          Speak to a doctor or dietitian before making significant changes, and{" "}
-          <a
-            href="#contact"
-            className="text-bone-300 underline decoration-lime-400/50 underline-offset-4 transition-colors hover:text-lime-400"
-          >
-            book a consultation
-          </a>{" "}
-          for a plan built around you.
-        </p>
+        <CalculatorDisclaimer className="mt-8" />
       </Reveal>
     </Section>
   );

@@ -1,4 +1,7 @@
-name: Deploy to GitHub Pages
+# The live site is https://fitwithvijay.in, hosted on Cloudflare.
+# This workflow only publishes the pages in redirect/ to the old address,
+# https://vijay951997.github.io/Fitness-website/, so old links still work.
+name: Redirect old GitHub Pages address
 
 on:
   push:
@@ -23,28 +26,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Build static site
-        # Tells next.config.ts to prefix every URL with the repo name,
-        # because project Pages are served from /Fitness-website/.
-        # Delete this env block if you move to a custom domain.
-        env:
-          GITHUB_PAGES: "true"
-        run: npm run build
-
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          # `output: "export"` writes the static site here.
-          path: ./out
+          # index.html covers the root; 404.html catches every other path.
+          path: ./redirect
 
   deploy:
     needs: build
