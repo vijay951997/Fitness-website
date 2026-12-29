@@ -73,7 +73,7 @@ export function Footer() {
         </div>
 
         <nav
-          aria-label="Coaching pages"
+          aria-label="More pages"
           className="mt-10 flex flex-wrap gap-x-7 gap-y-1 text-sm"
         >
           {landingPages.map((page) => (
@@ -85,6 +85,12 @@ export function Footer() {
               {page.linkLabel}
             </Link>
           ))}
+          <Link
+            href="/calorie-calculator/"
+            className="py-1.5 transition-colors hover:text-lime-400"
+          >
+            Calorie calculator
+          </Link>
         </nav>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-bone-50/12 pt-7 text-xs sm:flex-row sm:items-center sm:justify-between">
