@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { landingPages } from "@/config/landing";
 import { site } from "@/config/site";
 
 /** Required by `output: "export"` — generated once at build time. */
@@ -12,5 +13,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
     },
+    ...landingPages.map(({ slug }) => ({
+      url: `${site.url}/${slug}/`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 }

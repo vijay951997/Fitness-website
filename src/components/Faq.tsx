@@ -2,7 +2,12 @@ import { faqs } from "@/config/site";
 import { Reveal } from "./Reveal";
 import { Eyebrow, Heading, Section } from "./ui";
 
-export function Faq() {
+/** Shows the site-wide questions unless a page passes its own. */
+export function Faq({
+  items = faqs,
+}: {
+  items?: readonly { q: string; a: string }[];
+}) {
   return (
     <Section id="faq" tone="ink" className="noise">
       <div className="grid gap-8 lg:grid-cols-12 lg:gap-16">
@@ -15,7 +20,7 @@ export function Faq() {
         </Reveal>
 
         <div className="border-t border-bone-50/12 lg:col-span-8">
-          {faqs.map((faq, i) => (
+          {items.map((faq, i) => (
             <Reveal key={faq.q} delay={i * 50}>
               <details className="group border-b border-bone-50/12">
                 <summary className="flex cursor-pointer list-none items-baseline gap-3 py-5 text-left sm:gap-5 sm:py-6 [&::-webkit-details-marker]:hidden">
