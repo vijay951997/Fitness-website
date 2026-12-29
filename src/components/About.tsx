@@ -4,9 +4,9 @@ import { Reveal } from "./Reveal";
 import { Eyebrow, Heading, Section } from "./ui";
 
 const credentials = [
-  "Certified personal trainer",
-  "Corrective exercise & posture",
-  "Injury-aware programming",
+  "CFR Professional Fitness Trainer · ACFIT Academy, 2024",
+  "Prehab & Rehab Specialist · Prehab 121 Academy, 2025",
+  "Fitness Nutrition & Supplementation workshop · ACFIT Academy",
   "Nutrition for Indian diets",
 ];
 
