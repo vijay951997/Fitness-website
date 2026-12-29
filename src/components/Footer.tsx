@@ -30,7 +30,7 @@ export function Footer() {
               </Link>
             ))}
             <Link
-              href="#contact"
+              href="/#contact"
               className="label py-1.5 transition-colors hover:text-lime-400"
             >
               Contact

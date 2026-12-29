@@ -63,12 +63,12 @@ export function telLink() {
 }
 
 export const nav = [
-  { label: "About", href: "#about" },
-  { label: "Coaching", href: "#services" },
-  { label: "How it works", href: "#process" },
-  { label: "Plans", href: "#plans" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Calculators", href: "#dashboard" },
+  { label: "About", href: "/#about" },
+  { label: "Coaching", href: "/#services" },
+  { label: "How it works", href: "/#process" },
+  { label: "Plans", href: "/#plans" },
+  { label: "FAQ", href: "/#faq" },
+  { label: "Calculators", href: "/#dashboard" },
 ] as const;
 
 export const services = [
