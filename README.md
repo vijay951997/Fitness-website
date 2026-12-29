@@ -65,7 +65,7 @@ automatically.
 Connect the GitHub repo and use:
 
 - Build command: `npm run build`
-- Output directory: `.next`
+- Output directory: `out`
 
 ### Your own domain
 
